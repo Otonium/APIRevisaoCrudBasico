@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "/YjmAUJIn9U=",
+  "dgSpecHash": "A2w5JuJG/yw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\LojaApi.csproj",
+  "projectFilePath": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\LojaApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\47786092803\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\47786092803\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\LojaApi.csproj": {}
+    "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\LojaApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\LojaApi.csproj": {
+    "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\LojaApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\LojaApi.csproj",
+        "projectUniqueName": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\LojaApi.csproj",
         "projectName": "LojaApi",
-        "projectPath": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\LojaApi.csproj",
+        "projectPath": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\LojaApi.csproj",
         "packagesPath": "C:\\Users\\47786092803\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\obj\\",
+        "outputPath": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

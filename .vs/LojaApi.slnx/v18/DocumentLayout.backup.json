@@ -1,22 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\",
+  "WorkspaceRootPath": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{760F9139-BF40-4428-9160-8BB1C9F9744E}|LojaApi.csproj|c:\\users\\47786092803\\desktop\\dev3sem\\lojaapi\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{760F9139-BF40-4428-9160-8BB1C9F9744E}|LojaApi.csproj|solutionrelative:controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C2E6B5E2-ADE1-ADC6-CE85-B473A77DBC0B}|LojaApi.csproj|c:\\users\\47786092803\\desktop\\dev3sem\\revisaocrudbasico\\lojaapi\\data\\lojadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2E6B5E2-ADE1-ADC6-CE85-B473A77DBC0B}|LojaApi.csproj|solutionrelative:data\\lojadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{760F9139-BF40-4428-9160-8BB1C9F9744E}|LojaApi.csproj|c:\\users\\47786092803\\desktop\\dev3sem\\lojaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{760F9139-BF40-4428-9160-8BB1C9F9744E}|LojaApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C2E6B5E2-ADE1-ADC6-CE85-B473A77DBC0B}|LojaApi.csproj|c:\\users\\47786092803\\desktop\\dev3sem\\revisaocrudbasico\\lojaapi\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2E6B5E2-ADE1-ADC6-CE85-B473A77DBC0B}|LojaApi.csproj|solutionrelative:controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\Data\\LojaDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Data\\LojaDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C2E6B5E2-ADE1-ADC6-CE85-B473A77DBC0B}|LojaApi.csproj|c:\\users\\47786092803\\desktop\\dev3sem\\revisaocrudbasico\\lojaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2E6B5E2-ADE1-ADC6-CE85-B473A77DBC0B}|LojaApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{760F9139-BF40-4428-9160-8BB1C9F9744E}|LojaApi.csproj|c:\\users\\47786092803\\desktop\\dev3sem\\lojaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{760F9139-BF40-4428-9160-8BB1C9F9744E}|LojaApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{C2E6B5E2-ADE1-ADC6-CE85-B473A77DBC0B}|LojaApi.csproj|c:\\users\\47786092803\\desktop\\dev3sem\\revisaocrudbasico\\lojaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2E6B5E2-ADE1-ADC6-CE85-B473A77DBC0B}|LojaApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,43 +26,42 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "ProdutosController.cs",
-              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\Controllers\\ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\Controllers\\ProdutosController.cs",
               "RelativeDocumentMoniker": "Controllers\\ProdutosController.cs",
-              "ToolTip": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\Controllers\\ProdutosController.cs",
               "RelativeToolTip": "Controllers\\ProdutosController.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAcwKsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-01T13:21:29.428Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\Program.cs",
+              "ToolTip": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\Program.cs",
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-01T13:16:21.837Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-01T13:16:21.837Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "LojaDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\Data\\LojaDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\Data\\LojaDbContext.cs",
               "RelativeDocumentMoniker": "Data\\LojaDbContext.cs",
-              "ToolTip": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\Data\\LojaDbContext.cs",
+              "ToolTip": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\Data\\LojaDbContext.cs",
               "RelativeToolTip": "Data\\LojaDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwEoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-01T13:11:33.837Z",
               "EditorCaption": ""
@@ -71,14 +70,13 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\LojaApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\47786092803\\Desktop\\Dev3Sem\\RevisaoCrudBasico\\LojaApi\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-04-01T13:06:11.411Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-01T13:06:11.411Z"
             }
           ]
         },
